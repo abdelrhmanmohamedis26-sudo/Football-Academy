@@ -1,6 +1,3 @@
-
-
-
 let users = [
     {
         name: "Admin",
