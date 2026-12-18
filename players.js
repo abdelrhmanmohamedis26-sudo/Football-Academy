@@ -1,4 +1,5 @@
-let users = [
+
+let defaultUsers = [
     {
         name: "Admin",
         email: "admin@gmail.com",
@@ -12,3 +13,7 @@ let users = [
         role: "user"
     }
 ];
+
+let users = JSON.parse(localStorage.getItem("users")) || defaultUsers;
+
+localStorage.setItem("users", JSON.stringify(users));
