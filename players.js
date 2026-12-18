@@ -14,6 +14,16 @@ let defaultUsers = [
     }
 ];
 
-let users = JSON.parse(localStorage.getItem("users")) || defaultUsers;
+// Load Users
+let savedUsers = localStorage.getItem("users");
 
-localStorage.setItem("users", JSON.stringify(users));
+let users = savedUsers
+    ? JSON.parse(savedUsers)
+    : defaultUsers;
+
+if (!savedUsers) {
+    localStorage.setItem("users", JSON.stringify(users));
+}
+
+// Load Players
+let players = JSON.parse(localStorage.getItem("players")) || [];
