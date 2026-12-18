@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Football Academy Dashboard</title>
-
     <link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
@@ -15,8 +14,9 @@
         <h1>Football Academy</h1>
         <h2>Players Management</h2>
 
-        <div id="adminSection" class="hidden">
+        <div id="welcome"></div>
 
+        <div id="adminSection" class="hidden">
             <h3>Add New Player</h3>
 
             <input type="text" id="playerName" placeholder="Player Name">
@@ -26,26 +26,26 @@
             <input type="text" id="playerPosition" placeholder="Player Position">
 
             <button id="addPlayer">Add Player</button>
-
         </div>
 
         <h3>Players List</h3>
 
-        <table>
-            <thead>
-                <tr>
-                    <th>Name</th>
-                    <th>Age</th>
-                    <th>Position</th>
-                    <th>Actions</th>
-                </tr>
-            </thead>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Position</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
 
-            <tbody id="playersTable">
-            </tbody>
-        </table>
+                <tbody id="playersTable"></tbody>
+            </table>
+        </div>
 
-        <button id="logout">Logout</button>
+        <button id="logout" class="logout">Logout</button>
 
     </div>
 
