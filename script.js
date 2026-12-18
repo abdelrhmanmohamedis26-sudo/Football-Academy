@@ -1,4 +1,17 @@
-
+let users = [
+    {
+        name: "Admin",
+        email: "admin@test.com",
+        password: "123456",
+        role: "admin"
+    },
+    {
+        name: "Test User",
+        email: "user@test.com",
+        password: "123456",
+        role: "user"
+    }
+];
 
 
 let loginForm = document.getElementById("loginForm");
