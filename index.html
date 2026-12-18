@@ -4,13 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Football Academy | Login</title>
+    <title>Football Academy - Login</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div class="login-container">
-
         <h1>Football Academy</h1>
         <p>Welcome to Academy Management System</p>
 
@@ -24,7 +23,8 @@
             <button type="submit">Login</button>
         </form>
 
-        <p>Don't have an account?
+        <p id="registerText">
+            Don't have an account?
             <a href="#" id="showRegister">Register</a>
         </p>
 
@@ -35,11 +35,12 @@
 
             <input type="email" id="regEmail" placeholder="Email" required>
 
-            <input type="password" id="regPassword" placeholder="Password" required>
+            <input type="password" id="regPassword" placeholder="Password (at least 6 characters)" minlength="6" required>
 
             <button type="submit">Register</button>
         </form>
 
+        <p id="message"></p>
     </div>
 
     <script src="players.js"></script>
